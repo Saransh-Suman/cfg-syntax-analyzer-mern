@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saransh Suman — Bio-data</title>
+  <meta name="description" content="Bio-data of Saransh Suman — Personal particulars, academic qualifications, focus areas, and declaration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Saransh Suman</span>
+      </a>
+
+      <nav class="nav-group" aria-label="Primary navigation">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="index.html" class="nav-link">Overview</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="biodata.html" class="nav-link is-active">Bio-data</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="printBtn" title="Print current page" aria-label="Print current page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="Toggle color theme" aria-label="Toggle color theme">
+          <svg id="themeIconMoon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="themeIconSun" viewBox="0 0 24 24" aria-hidden="true" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section id="page-biodata" class="page-view is-active" aria-labelledby="biodata-heading">
+        <div class="bio-header">
+          <div class="bio-header-text">
+            <p class="eyebrow">02 / Bio-data</p>
+            <h1 class="page-title" id="biodata-heading">
+              <span class="title-wave">Bio-data</span>
+            </h1>
+            <p class="page-lead">
+              Personal particulars and academic record for Saransh Suman, undergraduate student in
+              Computer Science &amp; Engineering at Bangalore Institute of Technology and Founder of
+              OGsenior Technologies Pvt. Ltd.
+            </p>
+          </div>
+          <figure class="bio-photo-frame">
+            <img src="img/avatar.svg" alt="Saransh Suman illustrated monogram avatar" class="bio-photo" />
+          </figure>
+        </div>
+
+        <!-- Personal Particulars -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="section-title-tag" aria-hidden="true"></span>Personal Particulars</h2>
+          </div>
+
+          <dl class="bio-dl">
+            <dt>Full Name</dt>
+            <dd>Saransh Suman</dd>
+
+            <dt>Date of Birth</dt>
+            <dd><span class="placeholder-tag">[Add Date of Birth]</span></dd>
+
+            <dt>Father's Name</dt>
+            <dd><span class="placeholder-tag">[Add Father's Name]</span></dd>
+
+            <dt>Gender</dt>
+            <dd><span class="placeholder-tag">[Add Gender]</span></dd>
+
+            <dt>Nationality</dt>
+            <dd><span class="placeholder-tag">[Add Nationality]</span></dd>
+
+            <dt>Languages Known</dt>
+            <dd><span class="placeholder-tag">[Add Languages]</span></dd>
+
+            <dt>Current Location</dt>
+            <dd>Bengaluru, Karnataka, India</dd>
+
+            <dt>Permanent Address</dt>
+            <dd><span class="placeholder-tag">[Add Permanent Address]</span></dd>
+
+            <dt>Phone</dt>
+            <dd>
+              <button type="button" class="copy-trigger bio-link" data-copy="+91 91-223-81947">+91 91-223-81947</button>
+            </dd>
+
+            <dt>Email</dt>
+            <dd>
+              <button type="button" class="copy-trigger bio-link" data-copy="saranshmay2004@gmail.com">saranshmay2004@gmail.com</button>
+            </dd>
+
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/Saransh-Suman" target="_blank" rel="noopener noreferrer" class="bio-link">github.com/Saransh-Suman</a></dd>
+
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/saransh-suman/" target="_blank" rel="noopener noreferrer" class="bio-link">linkedin.com/in/saransh-suman</a></dd>
+
+            <dt>Startup</dt>
+            <dd><a href="https://www.ogsenior.com/" target="_blank" rel="noopener noreferrer" class="bio-link">ogsenior.com</a></dd>
+          </dl>
+        </div>
+
+        <!-- Academic Qualifications -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="section-title-tag" aria-hidden="true"></span>Academic Qualifications</h2>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Year</th>
+                  <th scope="col" class="num">Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E., Computer Science &amp; Engineering</td>
+                  <td>Bangalore Institute of Technology, Bengaluru</td>
+                  <td>Expected 2028</td>
+                  <td class="num">9.5 CGPA</td>
+                </tr>
+                <tr>
+                  <td>Class 12 (STEM + IP)</td>
+                  <td>Delhi Public School</td>
+                  <td>Completed</td>
+                  <td class="num">94%</td>
+                </tr>
+                <tr>
+                  <td>Class 10</td>
+                  <td>Bridgeford School</td>
+                  <td>Completed</td>
+                  <td class="num">95%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Areas of Focus -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="section-title-tag" aria-hidden="true"></span>Areas of Focus</h2>
+          </div>
+
+          <dl class="bio-dl">
+            <dt>Primary Stack</dt>
+            <dd>JavaScript, Python, React.js, Node.js, Express.js, Tailwind CSS, SQL, Supabase, MongoDB</dd>
+
+            <dt>Core Subjects</dt>
+            <dd>Data Structures &amp; Algorithms, OOP, DBMS, REST API Design, Agile/Scrum, GenAI &amp; Prompt Engineering</dd>
+
+            <dt>Interests</dt>
+            <dd>Entrepreneurship &amp; Product Building, GenAI &amp; Prompt Engineering, Full-Stack Web Development</dd>
+
+            <dt>Leadership</dt>
+            <dd>Chapter Lead at OSCode – BIT; Founder at NotesMasher; House Captain, Student Council</dd>
+          </dl>
+        </div>
+
+        <!-- Declaration -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title"><span class="section-title-tag" aria-hidden="true"></span>Declaration</h2>
+          </div>
+
+          <div class="declaration-box">
+            <p class="declaration-text">
+              I hereby declare that the information furnished above is true and accurate to the
+              best of my knowledge and belief.
+            </p>
+            <div class="declaration-meta">
+              <div class="declaration-left">
+                <span>Place: Bengaluru, India</span>
+                <span>Date: <span class="placeholder-tag">[Date]</span></span>
+              </div>
+              <div class="signature-block">
+                <p class="signature-name">Saransh Suman</p>
+                <p class="signature-label">Signature</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Saransh Suman</span>
+      <span class="footer-mono">HTML5 · CSS3 · jQuery · JavaScript</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

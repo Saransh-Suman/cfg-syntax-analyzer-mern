@@ -1,63 +1,22 @@
-# Compiler Syntax Analysis Using Context-Free Grammar (MERN Stack)
+# Saransh Suman — Portfolio Website
 
-**Course:** Theory of Computation (BCS503) — Assignment 2: TOC Application Development  
-**Stack:** MongoDB · Express.js · React (Vite + Tailwind CSS v4) · Node.js  
+A light, playful static portfolio website (Overview, Resume, and Bio-data) built with HTML5, CSS3, jQuery, and JavaScript, deployed automatically on **GitHub Pages**.
+
+## Live Site
+- **Portfolio:** https://saransh-suman.github.io/cfg-syntax-analyzer-mern/
+
+## Pages
+- `index.html` — Overview, contact copy chips, OGsenior highlight, quick navigation cards, and snapshot stats.
+- `resume.html` — Education, interactive filterable technical skills, collapsible experience & project cards, leadership, awards, and interests.
+- `biodata.html` — Personal particulars, academic qualification table, areas of focus, and printable declaration.
 
 ## Features
-1. **Lexical Analyzer (Tokenizer):** Converts raw input expressions and statements into typed token streams (`ID`, `NUM`, `OP`, `LPAREN`, `RPAREN`, etc.) with exact character positions.
-2. **Context-Free Grammar (CFG) Engine:**
-   - Parses custom CFG rules in `A -> α | β` notation.
-   - Automatically computes **FIRST** and **FOLLOW** sets using fixed-point iteration.
-   - Builds the **LL(1) Predictive Parsing Table** and detects **LL(1) conflicts / ambiguity**.
-3. **Top-Down LL(1) Stack Parser:** Executes step-by-step stack-based parsing (`Stack | Input | Action`) with accept/error diagnostics.
-4. **Interactive SVG Parse Tree Visualizer:** Renders hierarchical Concrete Syntax Trees (CST) with smooth, responsive SVG layout.
-5. **LMD & RMD Derivations:** Displays Leftmost Derivation (LMD) and Rightmost Derivation (RMD) sequences.
-6. **MongoDB Persistence:** Saves custom grammars and parse history (includes automatic in-memory fallback if MongoDB is not running locally).
+- Light playful stationery theme (`Bricolage Grotesque`, `Plus Jakarta Sans`, `JetBrains Mono`) with optional dark mode toggle (`localStorage`).
+- Sliding pill navigation indicator & scroll progress bar.
+- One-click copy-to-clipboard contact chips with toast feedback.
+- Interactive skill category filtering and collapsible experience/project bullets.
+- Print-ready styles for Resume and Bio-data.
 
-## Quick Start
-
-### 1. Backend (Express + Node + MongoDB)
-```bash
-cd server
-npm install
-npm run dev
-```
-The backend runs on `http://localhost:5000`.  
-*(Optional)* Copy `.env.example` to `.env` and set `MONGO_URI` if using MongoDB Atlas or local `mongod`. If MongoDB is unavailable, the server gracefully falls back to an in-memory store so the demo always works.
-
-### 2. Frontend (React + Vite + Tailwind CSS v4)
-```bash
-cd client
-npm install
-npm run dev
-```
-Open `http://localhost:5173` in your browser.
-
-## Project Structure
-```
-cfg-syntax-analyzer-mern/
-├── server/
-│   ├── server.js
-│   ├── models/
-│   │   ├── Grammar.js
-│   │   └── ParseHistory.js
-│   ├── engine/
-│   │   ├── lexer.js
-│   │   └── cfgParser.js
-│   ├── data/
-│   │   └── presets.js
-│   └── routes/
-│       └── api.js
-├── client/
-│   ├── index.html
-│   ├── vite.config.js
-│   └── src/
-│       ├── main.jsx
-│       ├── index.css
-│       ├── App.jsx
-│       └── components/
-│           ├── Navbar.jsx
-│           └── ParseTreeSVG.jsx
-├── PROJECT_REPORT_BCS503.md
-└── README.md
-```
+## Customization
+- Replace `img/avatar.svg` (and update the `src` attribute in `index.html` / `biodata.html`) with your own headshot whenever you like.
+- Fill in the dashed `[Add ...]` placeholders in `biodata.html` (Date of Birth, Father's Name, Gender, Nationality, Languages Known, Permanent Address, and Date).
